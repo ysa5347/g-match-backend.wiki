@@ -25,7 +25,8 @@
 
 <img width="400" height="800" alt="image" src="https://github.com/user-attachments/assets/cc4a824d-b3f6-40df-8731-c4adb1e019b2" />
 
----
+<br>
+<br>
 
 ## 2. 매칭 화면 구성
 
@@ -93,4 +94,4 @@
 <img width="416" height="341" alt="image" src="https://github.com/user-attachments/assets/badaa702-d207-4f9f-9d4a-eae96d896887" />
     
 
----
+<br>
