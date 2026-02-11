@@ -1,10 +1,10 @@
-# 🛜 G-Match API Documentation
+# G-Match API Documentation
 
 > GIST 기숙사 룸메이트 매칭 서비스 G-Match의 API 명세서입니다.
 
 <br>
 
-## 📋 목차
+## 목차
 - [Account API](#account-api)
   - [Auth API](#auth-api)
   - [Registration API](#registration-api)
