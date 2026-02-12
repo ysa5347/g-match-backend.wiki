@@ -4,3 +4,4 @@
 * [📄 매칭 상세](https://github.com/ysa5347/g-match-backend/wiki/%F0%9F%93%84-%EB%A7%A4%EC%B9%AD-%EC%83%81%EC%84%B8)
 * [📄 UI 명세서](https://github.com/ysa5347/g-match-backend/wiki/%F0%9F%93%84-UI--%EB%AA%85%EC%84%B8%EC%84%9C)
 * [📄 API 명세서](https://github.com/ysa5347/g-match-backend/wiki/%F0%9F%93%84-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [📄 DB ERD](https://github.com/ysa5347/g-match-backend/wiki/%F0%9F%93%84-DB-ERD)
